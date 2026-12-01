@@ -1,0 +1,5 @@
+request_id,case_id,requested_on,channel
+SYN-R001,SYN-C001,2026-11-20,email
+SYN-R002,SYN-C002,2026-11-22,phone
+SYN-R003,SYN-C007,2026-12-03,message
+SYN-R004,SYN-C009,2026-11-30,in_person

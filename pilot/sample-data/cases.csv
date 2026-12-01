@@ -1,0 +1,10 @@
+case_id,service_type,completed_on,contact_permission,opt_out,followup_due_on,followup_completed_on
+SYN-C001,installation,2026-11-10,yes,no,2026-11-17,2026-11-16
+SYN-C002,repair,2026-11-14,yes,no,2026-11-21,
+SYN-C003,installation,2026-11-18,yes,yes,2026-11-25,
+SYN-C004,repair,2026-11-20,no,no,2026-11-27,
+SYN-C005,repair,,yes,no,,
+SYN-C006,installation,2026-12-01,yes,no,2026-12-08,
+SYN-C007,repair,2026-11-19,yes,no,2026-11-26,2026-12-02
+SYN-C008,installation,2026-11-24,yes,no,2026-12-01,
+SYN-C009,repair,2026-11-23,yes,no,2026-11-30,2026-11-30

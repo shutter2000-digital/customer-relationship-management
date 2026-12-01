@@ -1,0 +1,6 @@
+complaint_id,case_id,opened_on,priority,status,owner_role,resolved_on
+SYN-CMP001,SYN-C001,2026-11-12,medium,resolved,service_coordinator,2026-11-16
+SYN-CMP002,SYN-C002,2026-11-15,high,escalated,service_supervisor,
+SYN-CMP003,SYN-C005,2026-11-27,medium,in_progress,service_coordinator,
+SYN-CMP004,SYN-C007,2026-11-21,low,resolved,service_coordinator,2026-12-04
+SYN-CMP005,SYN-C006,2026-12-02,low,open,service_coordinator,
