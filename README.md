@@ -3,13 +3,31 @@
 Customer Relationship Excellence deliverable: an actionable CRM and reputation plan plus lightweight tools and a demonstrable pilot, not a full CRM SaaS application. Company adoption and any live customer contact are optional and subject to approval.
 
 ## Status
-Initial repository scaffold only. No framework, application, deployment or automated checks have been initialized.
+
+The foundation includes versioned CSV templates, validated synthetic registers, an offline Python CLI, and CI. Company scope and evidence review is tracked in CRM-001. Full foundation acceptance in CRM-005 also requires that review.
 
 ## Structure
-See the repository folders and [AGENTS.md](AGENTS.md) for architectural boundaries and contribution rules.
+
+| Path | Purpose |
+| --- | --- |
+| `templates/tracking/` | Four header-only CSV register templates |
+| `pilot/sample-data/` | Matching synthetic fixtures |
+| `pilot/tools/` | Offline CSV validation and aggregate summary |
+| `tests/` | Standard-library unit and CLI tests |
+| `strategy/`, `docs/` | Toolkit design, backlog and decisions |
 
 ## Getting started
-The team should agree on requirements, initialize the required tooling, commit lockfiles and document reproducible setup, run and test commands here. Do not add production credentials.
+
+Use **Python 3.14.10** from the repository root. The toolkit uses the Python standard library.
+
+```sh
+python --version
+python -m unittest discover -s tests
+python pilot/tools/toolkit.py validate --data-dir pilot/sample-data
+python pilot/tools/toolkit.py summary --data-dir pilot/sample-data --as-of 2026-11-30
+```
+
+The summary goes to standard output and uses only synthetic aggregate figures. The pilot guide documents the schema, contact snapshot, date rules, expected output, and setup. The implementation decisions and backlog describe the company approval gates. [Pilot guide](pilot/README.md), [Decisions](docs/decisions/001-synthetic-register-foundation.md), [Backlog](docs/planning/development-backlog.md)
 
 ## Contributors and handover
 Track individual work through issues and reviewed PRs. Record actual contributions and maintain approved setup, demo and handover instructions. Publication and licensing require company approval.
