@@ -26,6 +26,15 @@ Customer Relationship Excellence deliverable: an actionable CRM and reputation p
 ## Validation
 - Check that each workflow specifies trigger, owner, steps, escalation, expected output and metric. Check templates for neutral language and realistic handover instructions.
 - If scripts or dashboards are added, document actual toolchain, dependencies and reproducible test commands in pilot/README.md. Test with sample data; document limitations and whether any live validation was authorized and completed.
+- Use Python 3.14.10 for foundation checks. Run `python -m unittest discover -s tests`, then use the fixture validation and fixed-cutoff summary commands in `pilot/README.md`.
 
 ## Definition of done
 Acceptance criteria addressed, appropriate checks performed or explicitly marked not run, relevant documentation updated, and limitations disclosed. A human reviewer decides whether the change is ready to merge.
+
+## Current design baseline and foundation gate
+
+- Read `strategy/crm-toolkit-design.md` and `docs/planning/development-backlog.md` before each task. Use stable CRM-NNN IDs, real GitHub issue links, acceptance criteria and actual dependencies.
+- Use versioned Markdown SOPs, spreadsheet-compatible CSV templates, synthetic records and a small offline Python standard-library validation/summary tool. No full CRM app, credentials, network integrations or automated outreach.
+- Never gate reviews by sentiment, complaints or incentives. Respect contact permissions and opt-outs. Report aggregate synthetic metrics only, with explicit cutoff and N/A zero denominator.
+- Verify fixture schema, duplicates, references, eligibility, deterministic summary and clean-clone CI; document exact Python version.
+- Scope and technical foundations are separate: do not falsely close scope/approval issues or claim the full solution is delivered.

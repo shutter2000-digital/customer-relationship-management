@@ -17,6 +17,8 @@ test-results/
 [Bb]in/
 [Oo]bj/
 TestResults/
+__pycache__/
+*.py[cod]
 # Sensitive local-only material
 private/
 *.pfx

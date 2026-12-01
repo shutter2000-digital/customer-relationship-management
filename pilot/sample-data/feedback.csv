@@ -1,0 +1,8 @@
+feedback_id,case_id,received_on,channel,rating
+SYN-F001,SYN-C001,2026-11-16,form,5
+SYN-F002,SYN-C002,2026-11-18,phone,1
+SYN-F003,SYN-C002,2026-11-22,in_person,
+SYN-F004,SYN-C003,2026-11-24,form,4
+SYN-F005,SYN-C005,2026-11-29,email,
+SYN-F006,SYN-C007,2026-12-01,form,3
+SYN-F007,SYN-C009,2026-11-30,in_person,
