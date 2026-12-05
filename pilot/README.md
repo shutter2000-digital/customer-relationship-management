@@ -86,6 +86,8 @@ The cutoff day is inclusive for completion, due dates, and recorded events. Elig
 
 Ratios with a zero denominator display `N/A`. Invitation coverage and feedback response use case counts. Published reviews and customer outcomes are outside these measurements.
 
+Use the [tracking and KPI definitions](evaluation/register-and-kpi-rules.md) when preparing a measurement or reviewing exclusions.
+
 The bundled scenario produces this output at the smoke cutoff:
 
 ```text
