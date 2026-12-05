@@ -4,7 +4,7 @@ Customer Relationship Excellence deliverable: an actionable CRM and reputation p
 
 ## Status
 
-The foundation includes versioned CSV templates, validated synthetic registers, an offline Python CLI, and CI. Company scope and evidence review is tracked in CRM-001. Full foundation acceptance in CRM-005 also requires that review.
+The foundation includes versioned CSV templates, validated synthetic registers, an offline Python CLI, and CI. The team proposal records the CRM-001 [scope and evidence boundaries](docs/planning/scope-and-evidence-boundaries.md) for company verification. Full foundation acceptance in CRM-005 also requires that review.
 
 ## Structure
 
