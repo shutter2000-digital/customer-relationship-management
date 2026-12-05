@@ -68,6 +68,7 @@ Source: [CRM design baseline](../../strategy/crm-toolkit-design.md) and [AGENTS.
 
 - Traceability: CRM-R01; CRM-T03.
 - Acceptance: Define installation/repair follow-up triggers, responsible role, timing proposals, opt-outs, escalation and closure criteria; validate ownership with company.
+- Planning draft — [Customer lifecycle and ownership](../../strategy/customer-lifecycle-and-ownership.md) · [GitHub issue #6](https://github.com/shutter2000-digital/customer-relationship-management/issues/6)
 
 **CRM-007 — Define complaint and service recovery SOP**
 
