@@ -11,7 +11,7 @@ Version 0.1.0 | Team handover package for company review | [CRM-014](https://git
 | Reusable forms and messages | [Feedback form](../../templates/forms/service-feedback.md), [complaint intake](../../templates/forms/complaint-intake.md), [service messages](../../templates/messages/service-feedback-and-complaints.md) and [review invitation copy](../../templates/messages/review-invitation.md) |
 | Offline tools and inputs | [Pilot setup and register schema](../../pilot/README.md), [header-only registers](../../templates/tracking/), [synthetic data](../../pilot/sample-data/README.md) and [KPI rules](../../pilot/evaluation/register-and-kpi-rules.md) |
 | Reproducible technical evidence | [Clean-clone foundation verification](../../pilot/evaluation/foundation-verification.md), [synthetic scenarios and outcomes](../../pilot/evaluation/synthetic-pilot-scenarios.md) and [CI instructions](../../.github/workflows/README.md) |
-| Company review materials | [Rollout and privacy guide](rollout-and-privacy.md) and [walkthrough and decision record](company-walkthrough.md) |
+| Company review materials | [Rollout and privacy guide](rollout-and-privacy.md), [walkthrough and decision record](company-walkthrough.md) and [optional reporting options](optional-reporting-options.md) |
 
 ## Demonstrate and transfer
 
