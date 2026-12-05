@@ -29,6 +29,7 @@ Source: [CRM design baseline](../../strategy/crm-toolkit-design.md) and [AGENTS.
 
 - Traceability: CRM-R01–06; CRM-D01–04.
 - Acceptance: Record assumptions, approval needs and public evidence limitations; distinguish reputation hypothesis from proven cause; no customer data or outreach.
+- Review material — [Scope and evidence boundaries](scope-and-evidence-boundaries.md) · [GitHub issue #1](https://github.com/shutter2000-digital/customer-relationship-management/issues/1)
 
 **CRM-002 — Initialize versioned toolkit schemas and synthetic fixtures**
 
