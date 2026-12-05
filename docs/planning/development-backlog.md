@@ -50,6 +50,7 @@ Source: [CRM design baseline](../../strategy/crm-toolkit-design.md) and [AGENTS.
 
 - Traceability: CRM-T01/02/06.
 - Acceptance: Reviewed PR, clean-clone offline sample validation and KPI smoke, passing CI; no claim of completed pilot or CRM deployment.
+- Verification evidence — [Clean-clone results](../../pilot/evaluation/foundation-verification.md) · [GitHub issue #5](https://github.com/shutter2000-digital/customer-relationship-management/issues/5)
 
 
 ### Wave 2
