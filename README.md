@@ -30,4 +30,5 @@ python pilot/tools/toolkit.py summary --data-dir pilot/sample-data --as-of 2026-
 The summary goes to standard output and uses only synthetic aggregate figures. The pilot guide documents the schema, contact snapshot, date rules, expected output, and setup. The implementation decisions and backlog describe the company approval gates. [Pilot guide](pilot/README.md), [Decisions](docs/decisions/001-synthetic-register-foundation.md), [Backlog](docs/planning/development-backlog.md)
 
 ## Contributors and handover
-Track individual work through issues and reviewed PRs. Record actual contributions and maintain approved setup, demo and handover instructions. Publication and licensing require company approval.
+
+Use the [toolkit handover and evidence guide](docs/handover/README.md) to find the workflows, templates, demo cases, test evidence and materials for company review. Track individual work through issues and reviewed PRs. Publication and licensing require company approval.
