@@ -30,6 +30,15 @@ Satisfied customers may be underrepresented in the public reviews. Voluntary par
 
 The CRM-001 assignee maintains the evidence record. For any future public snapshot, record the matched listing URL or ID, observation date and time zone, displayed aggregate and count, capture method, scope, limitation and evidence owner. Retain any authorized source capture in restricted storage and use only aggregate observations in Git. Any later company evaluation should record the eligible group, invitation and response coverage, review period, and possible sources of bias. Invitation counts measure outreach coverage. Published reviews, customer satisfaction and changes attributable to the toolkit require separate evidence.
 
+### Evidence verification record (CRM-001)
+
+| Check | Status | Required record |
+| --- | --- | --- |
+| Hypothesis vs. cause boundary | Confirmed in draft | Satisfied-customer underrepresentation is documented strictly as a hypothesis with alternative explanations; no rating-improvement claims. |
+| Data and outreach guard | Confirmed in draft | No customer PII, raw transcripts, credentials, or live outreach are included in Git; demonstration uses synthetic fixtures only. |
+| Restricted historical capture | Pending verification | Confirm the 24 November 2026 Dehiwala Google Maps figures and source locators are retained in company-approved restricted storage. |
+| Public snapshot re-check (if updated) | Pending verification | Record matched listing URL/place ID, observation date and time zone, displayed aggregate and count, capture method, scope, limitation, and evidence owner. |
+
 ## Decisions for company verification
 
 All four decisions are pending. Role labels describe proposed responsibilities for the walkthrough.
@@ -43,4 +52,15 @@ All four decisions are pending. Role labels describe proposed responsibilities f
 
 Keep review requests neutral and voluntary. Exclude incentives, pressure, rating targets, quotas for soliciting reviews, and requests to revise or remove honest feedback. Address service concerns independently and protect private details in public replies. Recheck the data protection authority's current texts and commencement orders before any authorized live processing. [Google Maps contribution policy](https://support.google.com/contributionpolicy/answer/7400114) · [Google Business Profile review guidance](https://support.google.com/business/answer/3474122?hl=en) · [Sri Lanka Data Protection Authority](https://www.dpa.gov.lk/Background)
 
-Record each company decision with its date, accountable role, outcome, approved scope and any conditions. Keep restricted evidence in company-approved storage. Bring open operational questions to the walkthrough. CRM-001 stays open for company scope and evidence verification. CRM-005 can reference the technical foundation, with full acceptance dependent on CRM-001. [Foundation decision](../decisions/001-synthetic-register-foundation.md) · [Development backlog](development-backlog.md)
+### Verification decision log
+
+Complete this table during the [company walkthrough](../handover/company-walkthrough.md) before closing CRM-001 (tracked in [GitHub issue #1](https://github.com/shutter2000-digital/customer-relationship-management/issues/1)).
+
+| Decision | Status | Decision date | Accountable role | Outcome | Approved scope and conditions |
+| --- | --- | --- | --- | --- | --- |
+| CRM-D01 — Workflow ownership and timing | Pending | TBD | Service lead (proposed) | Pending company review | TBD |
+| CRM-D02 — Contact and listing permissions | Pending | TBD | Contact & GBP owner (proposed) | Pending company review | TBD |
+| CRM-D03 — Data handling | Pending | TBD | Data / privacy owner (proposed) | Pending company review | TBD |
+| CRM-D04 — Tool choice and adoption | Pending | TBD | Company sponsor & service lead (proposed) | Pending company review | TBD |
+
+Record each company decision with its date, accountable role, outcome, approved scope and any conditions. Keep restricted evidence in company-approved storage. Bring open operational questions to the walkthrough. CRM-001 stays open for company scope, restricted historical evidence verification, and M1 PR review. CRM-005 can reference the technical foundation, with full acceptance dependent on CRM-001. [Foundation decision](../decisions/001-synthetic-register-foundation.md) · [Development backlog](development-backlog.md)
