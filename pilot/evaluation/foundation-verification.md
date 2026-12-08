@@ -24,4 +24,13 @@ python pilot/tools/toolkit.py summary --data-dir pilot/sample-data --as-of 2026-
 | Fixed-cutoff summary | Passed. Two consecutive runs produced identical output, matching the documented counts and ratios at the cutoff. [Expected summary](../README.md#summary-and-cutoff) |
 | Historical GitHub CI | The merged foundation commit passed the hosted checks. [Foundation merge CI](https://github.com/shutter2000-digital/customer-relationship-management/actions/runs/46640755508) |
 
+## Re-verification on `dev` (8 December 2026)
+
+Re-verified on a fresh local clone of `a4b081692989d5f164ab4ae339c62e41fa253c7f` (`dev`) on Windows with CPython `3.14.10`:
+
+- `git status --porcelain` remained empty before and after running the checks.
+- `unittest discover -s tests`: all 16 tests passed (`12.600s`).
+- `toolkit.py validate --data-dir pilot/sample-data`: passed (`Synthetic CRM registers are valid.`).
+- `toolkit.py summary --data-dir pilot/sample-data --as-of 2026-11-30`: passed, matching the fixed-cutoff output.
+
 The checks verify the supplied synthetic schema, eligibility and reporting logic. Real permission history, production controls, customer outcomes and company adoption remain outside this verification. [Foundation decision](../../docs/decisions/001-synthetic-register-foundation.md)
